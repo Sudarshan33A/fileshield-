@@ -1,0 +1,8 @@
+{
+  "name": "FileShield",
+  "description": "FileShield – Local SHA-256 cryptographic file integrity checker, comparator, and verifier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

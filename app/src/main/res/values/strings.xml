@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">FileShield</string>
+    <string name="tagline">Verify. Compare. Protect.</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_generate">Generator</string>
+    <string name="nav_compare">Compare</string>
+    <string name="nav_verify">Verify</string>
+    <string name="action_clear_all">Clear All</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_copy_hash">Copy Hash</string>
+    <string name="action_download_report">Download Report</string>
+    <string name="action_preview_report">Preview Report</string>
+    <string name="action_select_file">Select File</string>
+    <string name="action_replace_file">Replace File</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_verify_hash">Verify Hash</string>
+    <string name="file_limit_note">Max 100 MB • Processed 100% locally on-device</string>
+    <string name="privacy_title">Zero-Upload Local Security</string>
+    <string name="privacy_body">All SHA-256 calculations run locally on your device. FileShield never uploads files, stores contents, or sends data to external servers or AI services.</string>
+    <string name="safety_disclaimer_title">Important Security Boundary</string>
+    <string name="safety_disclaimer_body">Matching SHA-256 hashes mathematically prove that two files have identical byte contents. A hash match does not indicate that a file is safe or free of malware.</string>
+    <string name="match_banner">MATCH – Both files have identical contents.</string>
+    <string name="mismatch_banner">MISMATCH – File contents are different.</string>
+    <string name="verified_banner">VERIFIED</string>
+    <string name="hash_mismatch_banner">HASH MISMATCH</string>
+    <string name="copied_snackbar">SHA-256 hash copied to clipboard</string>
+    <string name="report_saved_snackbar">Integrity report saved</string>
+    <string name="workspace_cleared_snackbar">Workspace cleared</string>
+</resources>
